@@ -1,0 +1,10 @@
+﻿{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "app": { "version": "0.0.0", "url": "", "sha256": "" },
+  "firmware": {
+    "main": { "version": "0.0.0", "url": "", "sha256": "" },
+    "sub":  { "version": "0.0.0", "url": "", "sha256": "" }
+  },
+  "notes": "Initial release channel placeholder"
+}
