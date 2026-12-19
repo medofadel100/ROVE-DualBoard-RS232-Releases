@@ -1,10 +1,10 @@
-﻿{
+{
   "schemaVersion": 1,
   "channel": "stable",
-  "app": { "version": "0.0.0", "url": "", "sha256": "" },
+  "app": { "version": "0.2.0", "url": "", "sha256": "" },
   "firmware": {
-    "main": { "version": "0.0.0", "url": "", "sha256": "" },
-    "sub":  { "version": "0.0.0", "url": "", "sha256": "" }
+    "main": { "version": "0.2.0", "url": "", "sha256": "" },
+    "sub":  { "version": "0.2.0", "url": "", "sha256": "" }
   },
-  "notes": "Initial release channel placeholder"
+  "notes": "Placeholder manifest for ROVE LinkDesk v0.2.0. Publish real assets with SHA-256 before release."
 }
