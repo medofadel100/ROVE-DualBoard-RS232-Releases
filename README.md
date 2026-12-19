@@ -17,12 +17,27 @@ The desktop application uses this repository to:
 - support updating one board only or both
 
 ## Expected release contents
-- `latest.json` (stable manifest schema)
+- `latest.json` (stable manifest schema, served from the `master` branch)
 - `checksums.sha256`
 - `app/ROVE-DualBoard-Setup-vX.Y.Z.exe` (or portable zip)
 - `firmware/main/main_vX.Y.Z.bin`
 - `firmware/sub/sub_vX.Y.Z.bin`
 - `notes/vX.Y.Z.md`
+
+## Manifest shape consumed by the app
+```json
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "app": { "version": "0.2.0", "url": "...", "sha256": "..." },
+  "firmware": {
+    "main": { "version": "0.2.0", "url": "...", "sha256": "..." },
+    "sub":  { "version": "0.2.0", "url": "...", "sha256": "..." }
+  },
+  "notes": "..."
+}
+```
+Assets with an empty `url` are ignored by the GUI as placeholders.
 
 ## Security / integrity
 - Every artifact is published with SHA-256.
