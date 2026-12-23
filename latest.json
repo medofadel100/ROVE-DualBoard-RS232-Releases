@@ -2,28 +2,29 @@
   "schemaVersion": 1,
   "channel": "stable",
   "app": {
-    "version": "0.4.0",
-    "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v0.4.0/ROVE-LinkDesk-Setup-v0.4.0.exe",
-    "sha256": "0B41CD8041F21354BE9A6266E5BA35050B08BCAA07CA680ED480F7B2AE5338F0",
-    "size": 41670161,
-    "portableUrl": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v0.4.0/ROVE-LinkDesk-v0.4.0-portable.zip",
-    "portableSha256": "E62C0C5B51B7DAA31DADF03A1BEF7B75D67088FEF5DB3D48290EC6F1E7F5E4E5",
-    "portableSize": 55524698
+    "version": "1.5.2",
+    "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v1.5.2/ROVE-LinkDesk-Setup-v1.5.2.exe",
+    "sha256": "33EF6A3EE0ADE6C22B06274946D303D472C751C736174DF5F2E89C0EFC0F0ACA",
+    "size": 44345655,
+    "portableUrl": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v1.5.2/ROVE-LinkDesk-v1.5.2-portable.zip",
+    "portableSha256": "301C0DA9DEEE5B5F1DD03FC07B38BD71DF3BC6D9F3A0EC7F6CCC6796D61BFDAF",
+    "portableSize": 59420628
   },
   "firmware": {
     "main": {
-      "version": "0.4.0",
-      "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v0.4.0/ROVE-LinkDesk-MAIN-v0.4.0.bin",
-      "sha256": "14C6B83EEA5132973EF84CD08F708B145BB4D68921D52B56449E4A8C25FCABBD",
-      "size": 313552
+      "version": "0.5.0",
+      "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v1.5.2/ROVE-LinkDesk-MAIN-v0.5.0.bin",
+      "sha256": "D9B371D8EEC191D9234CF10098ABC4C7118BCCABE72ACC026825557D0690EECD",
+      "size": 319376
     },
     "sub": {
-      "version": "0.4.0",
-      "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v0.4.0/ROVE-LinkDesk-SUB-v0.4.0.bin",
-      "sha256": "F1E8BE17A1B3B1554683E979F2BFFA4B48ADD2D5E7F87573B9374D8D6F7D5C9C",
-      "size": 299696
+      "version": "0.5.0",
+      "url": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v1.5.2/ROVE-LinkDesk-SUB-v0.5.0.bin",
+      "sha256": "AD0261D35AECE726BD14D4D540872BBE66EA3A989403252906C910500D6C85EE",
+      "size": 303600
     }
   },
-  "checksumsUrl": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v0.4.0/SHA256SUMS.txt",
-  "notes": "ROVE LinkDesk v0.4.0 — Self-contained Windows Setup & Portable USB Edition, independent App/Main/Sub OTA, multi-mode shared-line protection, configurable link speed, auto mismatch detection, and live link diagnostics."
+  "checksumsUrl": "https://github.com/medofadel100/ROVE-DualBoard-RS232-Releases/releases/download/v1.5.2/SHA256SUMS.txt",
+  "notes": "ROVE LinkDesk v1.5.2 (FW v0.5.0) - Ed25519-signed OTA, 24/7 standalone auto-reboot & heartbeat, Dual-Bank A/B EEPROM, 1024B SEALED_HEX, non-blocking USB driver helper, and thread-safe serial/flash.",
+  "signature": "rehSxCCp9RyJAt4p4EIr7maCXlNTjMRm7NI9kouPn1nlxvfhZ/HP+wg6wo4RPZooncwRtv+b+GwRJ9GvEyK9CQ=="
 }
